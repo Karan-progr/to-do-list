@@ -1,23 +1,34 @@
-import logo from './logo.svg';
+import Addtask from './Addtask';
 import './App.css';
+import Header from './Header';
+import List from './List'
+import { useState } from 'react';
 
 function App() {
+
+
+  const [tasks, setTasks] = useState([
+        {"id": 1,
+          "content" : "study",
+          "status" : false
+        },
+        {"id": 2,
+          "content" : "eat",
+          "status" : false
+        },
+        {"id": 3,
+          "content" : "sleep",
+          "status" : false
+        }
+      ]);
+
+  const [searchTerm, setSearchTerm] = useState("");
+
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      <Header name="KARAN"/>
+      <List taskList = {tasks} setTasks = {setTasks} searchTerm = {searchTerm} setSearchTerm = {setSearchTerm} />
+      <Addtask taskList = {tasks} setTasks = {setTasks}/>
     </div>
   );
 }

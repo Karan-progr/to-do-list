@@ -1,0 +1,59 @@
+.List h2 {
+    color: white;
+}
+.hidden {
+    display: none;
+}
+
+.listItem:nth-child(n){
+    margin-right: 20px;
+    color: black;
+    font-size: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-image: linear-gradient(90deg, white, red);
+    margin: 0.2em;
+    border-radius: 0.3em;
+    box-shadow: 1px 1px 8px 0px rgb(255, 0, 0);
+}
+.List .icon {
+    font-size: 2rem;
+}
+.strikeThrough{
+    text-decoration: line-through;
+    text-decoration-color: rgb(255, 255, 255);
+}
+
+ul {
+    list-style-type: none;
+    margin: 0px;
+    padding: 0px;
+}
+
+.checkBox {
+    width: 2rem;
+    aspect-ratio: 1;
+    margin: 1rem;
+}
+
+.Search {
+    margin: 1rem;
+    padding: 1rem;
+    width: calc(100% - 4rem);
+    border-radius: 1em;
+    outline: 0px;
+    box-shadow: 1px 1px 3px 0px white;
+}
+
+.deleteBtn {
+    padding: 0.5rem;
+    margin: 1rem;
+    background-color: rgb(255, 0, 0);
+    border: none;
+    outline: none;
+}
+
+.deleteBtn:hover {
+    background-color: rgb(255, 0, 0);
+}
